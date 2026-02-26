@@ -11,7 +11,7 @@ const Auth = () => {
 
   // 1. Get the API URL from the environment file
   // Default to localhost if the variable is missing (safety fallback)
-  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
+  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

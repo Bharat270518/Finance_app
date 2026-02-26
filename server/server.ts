@@ -13,7 +13,10 @@ connectDB();
 
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: 'http://localhost:5173', // Vite's default port. Change if yours is different.
+  credentials: true
+}));
 app.use(express.json());
 app.use('/api/auth', authRoutes);
 
